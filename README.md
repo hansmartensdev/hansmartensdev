@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.webp" alt="Hans Martens: an Astro developer building beautiful websites. Free themes for Astro, Veghel, the Netherlands. Beside it, two themes on laptops: Astro Aurora, a SaaS theme with a moving violet light, and Astro Orbit, a portfolio and blog with a 3D droplet." width="100%" />
+  <img src="./banner.webp" alt="Hans Martens: an Astro developer building beautiful websites. Free themes for Astro, hansmartens.dev." width="100%" />
 </div>
 
 ### Hi, I'm Hans
