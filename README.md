@@ -8,14 +8,6 @@ I'm an Astro developer in Veghel, the Netherlands. I've built websites since 201
 
 ### My themes
 
-#### [Astro Aurora](https://github.com/hansmartensdev/Astro-Aurora)
-
-[![GitHub stars](https://img.shields.io/github/stars/hansmartensdev/Astro-Aurora?style=flat&logo=github&label=stars&color=7c3aed)](https://github.com/hansmartensdev/Astro-Aurora)
-
-A SaaS theme with a moving violet light behind the page, a blog, a portfolio, pricing and docs, in English, Spanish, French or Dutch. Built on [Velocity](https://github.com/southwellmedia/velocity).
-
-[Demo](https://aurora.hansmartens.dev) · [Docs](https://aurora.hansmartens.dev/docs/) · [Code](https://github.com/hansmartensdev/Astro-Aurora)
-
 #### [Astro Orbit](https://github.com/hansmartensdev/Astro-Orbit)
 
 [![GitHub stars](https://img.shields.io/github/stars/hansmartensdev/Astro-Orbit?style=flat&logo=github&label=stars&color=7c3aed)](https://github.com/hansmartensdev/Astro-Orbit)
