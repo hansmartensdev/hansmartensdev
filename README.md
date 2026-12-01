@@ -24,7 +24,7 @@ A starter theme for Astro 7 with 44 components, 8 colour themes and dark mode. L
 
 [Demo](https://astrorocket.dev) · [Code](https://github.com/hansmartensdev/Astro-Rocket)
 
-All three are free and MIT-licensed.
+All themes are free and MIT-licensed.
 
 ### How I build
 
