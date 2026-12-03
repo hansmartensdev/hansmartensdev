@@ -4,9 +4,17 @@
 
 ### Hi, I'm Hans
 
-I'm an Astro developer in Veghel, the Netherlands. I've built websites since 2010, and with [Astro](https://astro.build) since 2022. I build free themes for the Astro community. My website, [hansmartens.dev](https://hansmartens.dev), runs on the newest one.
+I'm an Astro developer in Veghel, the Netherlands. I've built websites since 2010, and with [Astro](https://astro.build) since 2022. I build free themes for the Astro community. My website, [hansmartens.dev](https://hansmartens.dev), runs on Astro Rocket.
 
 ### My themes
+
+#### [Astro Flightdeck](https://github.com/hansmartensdev/Astro-Flightdeck)
+
+[![GitHub stars](https://img.shields.io/github/stars/hansmartensdev/Astro-Flightdeck?style=flat&logo=github&label=stars&color=155dfc)](https://github.com/hansmartensdev/Astro-Flightdeck)
+
+My newest theme: a website for a software product (SaaS), with a dashboard in the hero, a pricing page, docs and customer stories, in three colours and four languages. Built on Astro Rocket.
+
+[Demo](https://flightdeck.hansmartens.dev) · [Code](https://github.com/hansmartensdev/Astro-Flightdeck) · [Read the post](https://hansmartens.dev/blog/introducing-astro-flightdeck/)
 
 #### [Astro Orbit](https://github.com/hansmartensdev/Astro-Orbit)
 
@@ -20,7 +28,7 @@ A portfolio and blog theme with a 3D droplet in the hero, in English, Spanish, F
 
 [![GitHub stars](https://img.shields.io/github/stars/hansmartensdev/Astro-Rocket?style=flat&logo=github&label=stars&color=316FFF)](https://github.com/hansmartensdev/Astro-Rocket)
 
-A starter theme for Astro 7 with 44 components, 8 colour themes and dark mode. Listed in the [Astro themes directory](https://astro.build/themes/details/astro-rocket/).
+A theme for a freelance web designer or developer, for Astro 7, with 70 components, three colours, four languages and light and dark mode. Listed in the [Astro themes directory](https://astro.build/themes/details/astro-rocket/).
 
 [Demo](https://astrorocket.dev) · [Code](https://github.com/hansmartensdev/Astro-Rocket)
 
@@ -37,6 +45,7 @@ I build with Astro, TypeScript and Tailwind CSS, and with Claude Code.
 
 ### On the blog
 
+- [Introducing Astro Flightdeck](https://hansmartens.dev/blog/introducing-astro-flightdeck/)
 - [Introducing Astro Aurora](https://hansmartens.dev/blog/introducing-astro-aurora/)
 - [Introducing Astro Orbit](https://hansmartens.dev/blog/introducing-astro-orbit/)
 - [The Lighthouse Score Explained](https://hansmartens.dev/blog/lighthouse-score-explained/)
