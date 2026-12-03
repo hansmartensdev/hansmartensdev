@@ -14,7 +14,7 @@ I'm an Astro developer in Veghel, the Netherlands. I've built websites since 201
 
 My newest theme: a website for a software product (SaaS), with a dashboard in the hero, a pricing page, docs and customer stories, in three colours and four languages. Built on Astro Rocket.
 
-[Demo](https://flightdeck.hansmartens.dev) · [Code](https://github.com/hansmartensdev/Astro-Flightdeck) · [Read the post](https://hansmartens.dev/blog/introducing-astro-flightdeck/)
+[Demo](https://astro-flightdeck.vercel.app) · [Code](https://github.com/hansmartensdev/Astro-Flightdeck) · [Read the post](https://hansmartens.dev/blog/introducing-astro-flightdeck/)
 
 #### [Astro Orbit](https://github.com/hansmartensdev/Astro-Orbit)
 
