@@ -1,18 +1,26 @@
 <div align="center">
-  <img src="./banner.webp" alt="Hans Martens: an Astro developer building beautiful websites. Free themes for Astro, hansmartens.dev." width="100%" />
+  <img src="./banner.webp" alt="Hans Martens: An Astro developer building beautiful websites. I'm Hans Martens, an Astro developer in Veghel, the Netherlands. I create free themes for Astro. hansmartens.dev" width="100%" />
 </div>
 
 ### Hi, I'm Hans
 
-I'm an Astro developer in Veghel, the Netherlands. I've built websites since 2010, and with [Astro](https://astro.build) since 2022. I build free themes for the Astro community. My website, [hansmartens.dev](https://hansmartens.dev), runs on Astro Rocket.
+I'm an Astro developer in Veghel, the Netherlands. I've built websites since 2010, and with [Astro](https://astro.build) since 2022. I build free themes for the Astro community. My website, [hansmartens.dev](https://hansmartens.dev), runs on Astro Lumetric, in its Stage design.
 
 ### My themes
+
+#### [Astro Lumetric](https://github.com/hansmartensdev/Astro-Lumetric)
+
+[![GitHub stars](https://img.shields.io/github/stars/hansmartensdev/Astro-Lumetric?style=flat&logo=github&label=stars&color=ccf541)](https://github.com/hansmartensdev/Astro-Lumetric)
+
+My newest theme: a website for a software product (SaaS) in two designs, Stage and Grid, with a pricing page, sign-in, docs and customer stories, one lime accent and four languages. Started from Astro Flightdeck.
+
+[Demo](https://astro-lumetric.vercel.app) · [Code](https://github.com/hansmartensdev/Astro-Lumetric) · [Read the post](https://hansmartens.dev/blog/introducing-astro-lumetric/)
 
 #### [Astro Flightdeck](https://github.com/hansmartensdev/Astro-Flightdeck)
 
 [![GitHub stars](https://img.shields.io/github/stars/hansmartensdev/Astro-Flightdeck?style=flat&logo=github&label=stars&color=155dfc)](https://github.com/hansmartensdev/Astro-Flightdeck)
 
-My newest theme: a website for a software product (SaaS), with a dashboard in the hero, a pricing page, docs and customer stories, in three colours and four languages. Built on Astro Rocket.
+A website for a software product (SaaS), with a dashboard in the hero, a pricing page, docs and customer stories, in two colours and four languages. Built on Astro Rocket.
 
 [Demo](https://astro-flightdeck.vercel.app) · [Code](https://github.com/hansmartensdev/Astro-Flightdeck) · [Read the post](https://hansmartens.dev/blog/introducing-astro-flightdeck/)
 
@@ -28,11 +36,11 @@ A portfolio and blog theme with a 3D droplet in the hero, in English, Spanish, F
 
 [![GitHub stars](https://img.shields.io/github/stars/hansmartensdev/Astro-Rocket?style=flat&logo=github&label=stars&color=316FFF)](https://github.com/hansmartensdev/Astro-Rocket)
 
-A theme for a freelance web designer or developer, for Astro 7, with 70 components, three colours, four languages and light and dark mode. Listed in the [Astro themes directory](https://astro.build/themes/details/astro-rocket/).
+A theme for a freelance web designer or developer, for Astro 7, with 70 components, two colours, four languages and light and dark mode. Listed in the [Astro themes directory](https://astro.build/themes/details/astro-rocket/).
 
 [Demo](https://astrorocket.dev) · [Code](https://github.com/hansmartensdev/Astro-Rocket)
 
-All themes are free and MIT-licensed.
+All four themes are free and MIT-licensed, and I've submitted all four to the [Astro themes directory](https://astro.build/themes/).
 
 ### How I build
 
@@ -45,6 +53,8 @@ I build with Astro, TypeScript and Tailwind CSS, and with Claude Code.
 
 ### On the blog
 
+- [Introducing Astro Lumetric](https://hansmartens.dev/blog/introducing-astro-lumetric/)
+- [What is a SaaS theme?](https://hansmartens.dev/blog/what-is-a-saas-theme/)
 - [Introducing Astro Flightdeck](https://hansmartens.dev/blog/introducing-astro-flightdeck/)
 - [Introducing Astro Aurora](https://hansmartens.dev/blog/introducing-astro-aurora/)
 - [Introducing Astro Orbit](https://hansmartens.dev/blog/introducing-astro-orbit/)
