@@ -64,4 +64,4 @@ More at [hansmartens.dev/blog](https://hansmartens.dev/blog).
 
 ### Find me
 
-[hansmartens.dev](https://hansmartens.dev) · [Contact](https://hansmartens.dev/contact) · [LinkedIn](https://www.linkedin.com/in/hansmartensdev/)
+[hansmartens.dev](https://hansmartens.dev) · [Contact](https://hansmartens.dev/contact) · [LinkedIn](https://www.linkedin.com/in/hansmartensdev/) · [X](https://x.com/hansmartens_dev) · [Bluesky](https://bsky.app/profile/hansmartensdev.bsky.social)
