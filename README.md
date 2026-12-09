@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="./banner.webp" alt="Hans Martens: An Astro developer building beautiful websites. I'm Hans Martens, an Astro developer in Veghel, the Netherlands. I create free themes for Astro. hansmartens.dev" width="100%" />
+  <img src="./banner.webp" alt="Hans Martens: a portrait of Hans in dots of violet, blue and green light, and beside it Hi, I'm Hans Martens. I craft beautiful Astro websites. hansmartens.dev" width="100%" />
 </div>
 
 ### Hi, I'm Hans
 
-I'm an Astro developer in Veghel, the Netherlands. I've built websites since 2010, and with [Astro](https://astro.build) since 2022. I build Astro themes for the Astro community: free, MIT-licensed ones, and Astro Galaxy, my premium theme. My website, [hansmartens.dev](https://hansmartens.dev), runs on Astro Galaxy.
+I'm an Astro developer in Veghel, the Netherlands. I've built websites since 2010, and with [Astro](https://astro.build) since 2022. I build Astro themes for the Astro community: free, MIT-licensed ones, and Astro Galaxy, my premium theme.
 
 ### My themes
 
