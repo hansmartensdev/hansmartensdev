@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.webp" alt="Hans Martens: a portrait of Hans in dots of violet, blue and green light, and beside it Hi, I'm Hans Martens. I craft beautiful Astro websites. hansmartens.dev" width="100%" />
+  <img src="./banner.webp" alt="Hans Martens: Hi, I'm Hans Martens. I craft beautiful Astro websites. hansmartens.dev" width="100%" />
 </div>
 
 ### Hi, I'm Hans
