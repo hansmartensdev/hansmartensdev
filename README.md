@@ -4,13 +4,19 @@
 
 ### Hi, I'm Hans
 
-I'm an Astro developer in Veghel, the Netherlands. I've built websites since 2010, and with [Astro](https://astro.build) since 2022. I build Astro themes for the Astro community: free, MIT-licensed ones, and Astro Galaxy, my premium theme.
+I'm an Astro developer in Veghel, the Netherlands. I've built websites since 2010, and with [Astro](https://astro.build) since 2022. I build Astro themes for the Astro community: free, MIT-licensed ones, and Astro Galaxy and Astro Nebula, my premium themes.
 
 ### My themes
 
+#### [Astro Nebula](https://hansmartens.dev/themes/astro-nebula/)
+
+My newest theme, and my second premium one: your developer website, ready to go. An Astro 7 theme in navy, lit in green, blue and violet, with project pages, a blog, about and contact pages, dark and light mode, and built for Claude Code. €59, paid once, through Polar, with access to the theme's private repository on GitHub.
+
+[Demo](https://astro-nebula-dev.hansmartens.workers.dev) · [Get the theme](https://buy.polar.sh/polar_cl_yv8tn2XMhUFin93M9h2iTSpq9mUZrRyqE0gMY0DXXfo) · [View the theme](https://hansmartens.dev/themes/astro-nebula/)
+
 #### [Astro Galaxy](https://hansmartens.dev/themes/astro-galaxy/)
 
-My newest theme, and my premium one: your developer website, ready to go. An Astro 7 theme with project pages, a blog, about and contact pages, dark and light mode, built for Claude Code, and 100 on Lighthouse. €59, paid once, through Polar, with access to the theme's private repository on GitHub.
+My first premium theme: your developer website, ready to go. An Astro 7 theme with project pages, a blog, about and contact pages, dark and light mode, built for Claude Code, and 100 on Lighthouse. €59, paid once, through Polar, with access to the theme's private repository on GitHub.
 
 [Demo](https://astro-galaxy.hansmartens.workers.dev) · [Get the theme](https://buy.polar.sh/polar_cl_mxqmkGwUkrfB3etleBxmhkXeKr4hOmKzmAUKj2oC7LS) · [View the theme](https://hansmartens.dev/themes/astro-galaxy/)
 
@@ -18,17 +24,9 @@ My newest theme, and my premium one: your developer website, ready to go. An Ast
 
 [![GitHub stars](https://img.shields.io/github/stars/hansmartensdev/Astro-Lumetric?style=flat&logo=github&label=stars&color=ccf541)](https://github.com/hansmartensdev/Astro-Lumetric)
 
-A website for a software product (SaaS) in two designs, Stage and Grid, with a pricing page, sign-in, docs and customer stories, one lime accent and four languages. Started from Astro Flightdeck.
+A website for a software product (SaaS) in two designs, Stage and Grid, with a pricing page, sign-in, docs and customer stories, one lime accent and four languages.
 
 [Demo](https://astro-lumetric.vercel.app) · [Code](https://github.com/hansmartensdev/Astro-Lumetric) · [View the theme](https://hansmartens.dev/themes/astro-lumetric/)
-
-#### [Astro Flightdeck](https://github.com/hansmartensdev/Astro-Flightdeck)
-
-[![GitHub stars](https://img.shields.io/github/stars/hansmartensdev/Astro-Flightdeck?style=flat&logo=github&label=stars&color=155dfc)](https://github.com/hansmartensdev/Astro-Flightdeck)
-
-A website for a software product (SaaS), with a dashboard in the hero, a pricing page, docs and customer stories, in two colours and four languages. Built on Astro Rocket.
-
-[Demo](https://astro-flightdeck.vercel.app) · [Code](https://github.com/hansmartensdev/Astro-Flightdeck)
 
 #### [Astro Orbit](https://github.com/hansmartensdev/Astro-Orbit)
 
@@ -46,7 +44,7 @@ A theme for a freelance web designer or developer, for Astro 7, with 70 componen
 
 [Demo](https://astrorocket.dev) · [Code](https://github.com/hansmartensdev/Astro-Rocket) · [View the theme](https://hansmartens.dev/themes/astro-rocket/)
 
-Astro Lumetric, Astro Flightdeck, Astro Orbit and Astro Rocket are free and MIT-licensed, and I've submitted all four to the [Astro themes directory](https://astro.build/themes/).
+Astro Lumetric, Astro Orbit and Astro Rocket are free and MIT-licensed, and I've submitted all three to the [Astro themes directory](https://astro.build/themes/).
 
 ### How I build
 
@@ -59,6 +57,7 @@ I build with Astro, TypeScript and Tailwind CSS, and with Claude Code.
 
 ### On the blog
 
+- [Introducing Astro Nebula](https://hansmartens.dev/blog/introducing-astro-nebula/)
 - [What is a SaaS theme?](https://hansmartens.dev/blog/what-is-a-saas-theme/)
 - [Hi, I'm Hans Martens](https://hansmartens.dev/blog/introducing-myself/)
 - [Why I Build with Astro](https://hansmartens.dev/blog/why-i-build-with-astro/)
