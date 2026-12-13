@@ -12,37 +12,37 @@ Until 2 January 2027, my three premium themes are €20 off with the code `XMAS2
 
 ### My themes
 
-#### [Astro Spectra](https://hansmartens.dev/themes/astro-spectra/)
+#### <img src="./icons/astro-spectra.png" width="24" height="24" alt="" align="top"> [Astro Spectra](https://hansmartens.dev/themes/astro-spectra/)
 
 My newest theme, and my third premium one: your portfolio, with your work in depth. An Astro 7 theme for product designers and makers, with case studies, a gallery per project and a journal, on navy lit in green, blue and violet, in four languages, and built for Claude Code. €79, paid once, through Polar, with access to the theme's private repository on GitHub.
 
 [Demo](https://astro-spectra.hansmartens.workers.dev) · [Get the theme](https://buy.polar.sh/polar_cl_bhxhWLLSJ6lyhnK0iQSaemZed9Rw0MkzN5C1631juAn) · [View the theme](https://hansmartens.dev/themes/astro-spectra/)
 
-#### [Astro Nebula](https://hansmartens.dev/themes/astro-nebula/)
+#### <img src="./icons/astro-nebula.png" width="24" height="24" alt="" align="top"> [Astro Nebula](https://hansmartens.dev/themes/astro-nebula/)
 
 My second premium theme: your developer website, ready to go. An Astro 7 theme in navy, lit in green, blue and violet, with project pages, a blog, about and contact pages, dark and light mode, and built for Claude Code. €59, paid once, through Polar, with access to the theme's private repository on GitHub.
 
 [Demo](https://astro-nebula-dev.hansmartens.workers.dev) · [Get the theme](https://buy.polar.sh/polar_cl_yv8tn2XMhUFin93M9h2iTSpq9mUZrRyqE0gMY0DXXfo) · [View the theme](https://hansmartens.dev/themes/astro-nebula/)
 
-#### [Astro Galaxy](https://hansmartens.dev/themes/astro-galaxy/)
+#### <img src="./icons/astro-galaxy.png" width="24" height="24" alt="" align="top"> [Astro Galaxy](https://hansmartens.dev/themes/astro-galaxy/)
 
 My first premium theme: your developer website, ready to go. An Astro 7 theme with project pages, a blog, about and contact pages, dark and light mode, built for Claude Code, and 100 on Lighthouse. €59, paid once, through Polar, with access to the theme's private repository on GitHub.
 
 [Demo](https://astro-galaxy.hansmartens.workers.dev) · [Get the theme](https://buy.polar.sh/polar_cl_dJ7STBUBm8Xl3XIinZWSax3I7DPjpDghPL4Xf1VJV4I) · [View the theme](https://hansmartens.dev/themes/astro-galaxy/)
 
-#### [Astro Lumetric](https://github.com/hansmartensdev/Astro-Lumetric)
+#### <img src="./icons/astro-lumetric.png" width="24" height="24" alt="" align="top"> [Astro Lumetric](https://github.com/hansmartensdev/Astro-Lumetric)
 
 A website for a software product (SaaS) in two designs, Stage and Grid, with a pricing page, sign-in, docs and customer stories, one lime accent and four languages.
 
 [Demo](https://astro-lumetric.vercel.app) · [Code](https://github.com/hansmartensdev/Astro-Lumetric) · [View the theme](https://hansmartens.dev/themes/astro-lumetric/)
 
-#### [Astro Orbit](https://github.com/hansmartensdev/Astro-Orbit)
+#### <img src="./icons/astro-orbit.png" width="24" height="24" alt="" align="top"> [Astro Orbit](https://github.com/hansmartensdev/Astro-Orbit)
 
 A portfolio and blog theme with a 3D droplet in the hero, in English, Spanish, French or Dutch. Built on Velocity.
 
 [Demo](https://orbit.hansmartens.dev) · [Code](https://github.com/hansmartensdev/Astro-Orbit) · [View the theme](https://hansmartens.dev/themes/astro-orbit/)
 
-#### [Astro Rocket](https://github.com/hansmartensdev/Astro-Rocket)
+#### <img src="./icons/astro-rocket.png" width="24" height="24" alt="" align="top"> [Astro Rocket](https://github.com/hansmartensdev/Astro-Rocket)
 
 A theme for a freelance web designer or developer, for Astro 7, with 70 components, two colours, four languages and light and dark mode. Listed in the [Astro themes directory](https://astro.build/themes/details/astro-rocket/).
 
