@@ -4,25 +4,19 @@
 
 ### Hi, I'm Hans
 
-I'm an Astro developer in Veghel, the Netherlands. I've built websites since 2010, and with [Astro](https://astro.build) since 2022. I build Astro themes for the Astro community: free, MIT-licensed ones, and Astro Spectra, Astro Galaxy and Astro Nebula, my premium themes.
+I'm an Astro developer in Veghel, the Netherlands. I've built websites since 2010, and with [Astro](https://astro.build) since 2022. I build Astro themes for the Astro community: free, MIT-licensed ones, and Astro Spectra and Astro Galaxy, my premium themes.
 
 ### Christmas discount
 
-Until 2 January 2027, my three premium themes are €20 off with the code `XMAS2026` at the checkout: Astro Spectra for €59 instead of €79, and Astro Galaxy and Astro Nebula for €39 instead of €59. Paid once.
+Until 2 January 2027, my two premium themes are €20 off with the code `XMAS2026` at the checkout: Astro Spectra and Astro Galaxy for €39 instead of €59. Paid once.
 
 ### My themes
 
 #### <img src="./icons/astro-spectra.png" width="24" height="24" alt="" align="top"> [Astro Spectra](https://hansmartens.dev/themes/astro-spectra/)
 
-My newest theme, and my third premium one: your portfolio, with your work in depth. An Astro 7 theme for product designers and makers, with case studies, a gallery per project and a journal, on navy lit in green, blue and violet, in four languages, and built for Claude Code. €79, paid once, through Polar, with access to the theme's private repository on GitHub.
+My newest theme, and my second premium one: your portfolio, with your work in depth. An Astro 7 theme for product designers and makers, with case studies, a gallery per project and a journal, on navy lit in green, blue and violet, in four languages, and built for Claude Code. €59, paid once, through Polar, with access to the theme's private repository on GitHub.
 
 [Demo](https://astro-spectra.hansmartens.workers.dev) · [Get the theme](https://buy.polar.sh/polar_cl_bhxhWLLSJ6lyhnK0iQSaemZed9Rw0MkzN5C1631juAn) · [View the theme](https://hansmartens.dev/themes/astro-spectra/)
-
-#### <img src="./icons/astro-nebula.png" width="24" height="24" alt="" align="top"> [Astro Nebula](https://hansmartens.dev/themes/astro-nebula/)
-
-My second premium theme: your developer website, ready to go. An Astro 7 theme in navy, lit in green, blue and violet, with project pages, a blog, about and contact pages, dark and light mode, and built for Claude Code. €59, paid once, through Polar, with access to the theme's private repository on GitHub.
-
-[Demo](https://astro-nebula-dev.hansmartens.workers.dev) · [Get the theme](https://buy.polar.sh/polar_cl_yv8tn2XMhUFin93M9h2iTSpq9mUZrRyqE0gMY0DXXfo) · [View the theme](https://hansmartens.dev/themes/astro-nebula/)
 
 #### <img src="./icons/astro-galaxy.png" width="24" height="24" alt="" align="top"> [Astro Galaxy](https://hansmartens.dev/themes/astro-galaxy/)
 
@@ -62,7 +56,6 @@ I build with Astro, TypeScript and Tailwind CSS, and with Claude Code.
 ### On the blog
 
 - [Introducing Astro Spectra](https://hansmartens.dev/blog/introducing-astro-spectra/)
-- [Introducing Astro Nebula](https://hansmartens.dev/blog/introducing-astro-nebula/)
 - [What is a SaaS theme?](https://hansmartens.dev/blog/what-is-a-saas-theme/)
 - [Hi, I'm Hans Martens](https://hansmartens.dev/blog/introducing-myself/)
 - [Why I Build with Astro](https://hansmartens.dev/blog/why-i-build-with-astro/)
