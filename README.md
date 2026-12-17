@@ -8,7 +8,7 @@ I'm an Astro developer in Veghel, the Netherlands. I've built websites since 201
 
 ### Christmas discount
 
-Until 2 January 2027, my two premium themes are €20 off with the code `XMAS2026` at the checkout: Astro Spectra and Astro Galaxy for €39 instead of €59. Paid once.
+Until 2 January 2027, my two premium themes are €20 off with the code `XMAS2026` at the checkout: Astro Spectra for €59 and Astro Galaxy for €39. Paid once.
 
 ### My themes
 
