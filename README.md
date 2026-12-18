@@ -48,7 +48,7 @@ A theme for a freelance web designer or developer, for Astro 7, with 70 componen
 
 [Demo](https://astrorocket.dev) · [Code](https://github.com/hansmartensdev/Astro-Rocket) · [View the theme](https://hansmartens.dev/themes/astro-rocket/)
 
-Astro Eclipse, Astro Orbit and Astro Rocket are free and MIT-licensed. I've submitted Orbit and Rocket to the [Astro themes directory](https://astro.build/themes/).
+Astro Eclipse, Astro Orbit and Astro Rocket are free and MIT-licensed. I've submitted Orbit, Rocket and Eclipse to the [Astro themes directory](https://astro.build/themes/).
 
 ### How I build
 
