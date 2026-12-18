@@ -30,6 +30,12 @@ My third premium theme: a website for a software product (SaaS) in two designs, 
 
 [Demo](https://astro-lumetric.hansmartens.workers.dev) · [Get the theme](https://buy.polar.sh/polar_cl_vcd5p3pqQQBhXnZAsDFVOUeFoKouwW45yMYee12rZfr) · [View the theme](https://hansmartens.dev/themes/astro-lumetric/)
 
+#### <img src="./icons/astro-eclipse.png" width="24" height="24" alt="" align="top"> [Astro Eclipse](https://github.com/hansmartensdev/Astro-Eclipse)
+
+My newest free theme: an Astro 7 theme with an eclipse rising behind its hero, drawn live on a WebGL canvas in violet, orange or blue. With projects, a blog, docs and search, in English, Spanish, French or Dutch, dark and light mode, and 100 on Lighthouse on mobile.
+
+[Demo](https://astro-eclipse.vercel.app) · [Code](https://github.com/hansmartensdev/Astro-Eclipse) · [View the theme](https://hansmartens.dev/themes/astro-eclipse/)
+
 #### <img src="./icons/astro-orbit.png" width="24" height="24" alt="" align="top"> [Astro Orbit](https://github.com/hansmartensdev/Astro-Orbit)
 
 A portfolio and blog theme with a 3D droplet in the hero, in English, Spanish, French or Dutch. Built on Velocity.
@@ -42,7 +48,7 @@ A theme for a freelance web designer or developer, for Astro 7, with 70 componen
 
 [Demo](https://astrorocket.dev) · [Code](https://github.com/hansmartensdev/Astro-Rocket) · [View the theme](https://hansmartens.dev/themes/astro-rocket/)
 
-Astro Orbit and Astro Rocket are free and MIT-licensed, and I've submitted both to the [Astro themes directory](https://astro.build/themes/).
+Astro Eclipse, Astro Orbit and Astro Rocket are free and MIT-licensed. I've submitted Orbit and Rocket to the [Astro themes directory](https://astro.build/themes/).
 
 ### How I build
 
