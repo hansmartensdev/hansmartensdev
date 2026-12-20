@@ -4,7 +4,7 @@
 
 ### Hi, I'm Hans
 
-I'm an Astro developer in Veghel, the Netherlands. I've built websites since 2010, and with [Astro](https://astro.build) since 2022. I build Astro themes for the Astro community: Astro Rocket, free and MIT-licensed, and Astro Spectra, Astro Galaxy and Astro Lumetric, my premium themes.
+I'm an Astro developer in Veghel, the Netherlands. I've built websites since 2010, and with [Astro](https://astro.build) since 2022. I build Astro themes for the Astro community: free, MIT-licensed ones, and Astro Spectra, Astro Galaxy and Astro Lumetric, my premium themes.
 
 ### Christmas discount
 
@@ -30,13 +30,19 @@ My third premium theme: a website for a software product (SaaS) in two designs, 
 
 [Demo](https://astro-lumetric.hansmartens.workers.dev) · [Get the theme](https://buy.polar.sh/polar_cl_vcd5p3pqQQBhXnZAsDFVOUeFoKouwW45yMYee12rZfr) · [View the theme](https://hansmartens.dev/themes/astro-lumetric/)
 
+#### <img src="./icons/astro-orbit.png" width="24" height="24" alt="" align="top"> [Astro Orbit](https://github.com/hansmartensdev/Astro-Orbit)
+
+A portfolio and blog theme with a 3D droplet in the hero, in English, Spanish, French or Dutch. Built on Velocity.
+
+[Demo](https://orbit.hansmartens.dev) · [Code](https://github.com/hansmartensdev/Astro-Orbit) · [View the theme](https://hansmartens.dev/themes/astro-orbit/)
+
 #### <img src="./icons/astro-rocket.png" width="24" height="24" alt="" align="top"> [Astro Rocket](https://github.com/hansmartensdev/Astro-Rocket)
 
 A theme for a freelance web designer or developer, for Astro 7, with 70 components, two colours, four languages and light and dark mode. Listed in the [Astro themes directory](https://astro.build/themes/details/astro-rocket/).
 
 [Demo](https://astrorocket.dev) · [Code](https://github.com/hansmartensdev/Astro-Rocket) · [View the theme](https://hansmartens.dev/themes/astro-rocket/)
 
-Astro Rocket is free and MIT-licensed.
+Astro Orbit and Astro Rocket are free and MIT-licensed, and I've submitted both to the [Astro themes directory](https://astro.build/themes/).
 
 ### How I build
 
