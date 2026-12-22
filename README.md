@@ -4,11 +4,11 @@
 
 ### Hi, I'm Hans
 
-I'm an Astro developer in Veghel, the Netherlands. I've built websites since 2010, and with [Astro](https://astro.build) since 2022. I build Astro themes for the Astro community: free, MIT-licensed ones, and Astro Spectra, Astro Galaxy and Astro Lumetric, my premium themes.
+I'm an Astro developer in Veghel, the Netherlands. I've built websites since 2010, and with [Astro](https://astro.build) since 2022. I build Astro themes for the Astro community: free, MIT-licensed ones, and Astro Spectra and Astro Lumetric, my premium themes.
 
 ### Christmas discount
 
-Until 2 January 2027, my three premium themes are €20 off with the code `XMAS2026` at the checkout: Astro Spectra for €59, Astro Galaxy for €39 and Astro Lumetric for €39. Paid once.
+Until 2 January 2027, my premium themes are €20 off with the code `XMAS2026` at the checkout: Astro Spectra for €59 and Astro Lumetric for €39. Paid once.
 
 ### My themes
 
@@ -17,12 +17,6 @@ Until 2 January 2027, my three premium themes are €20 off with the code `XMAS2
 My second premium theme: your portfolio, with your work in depth. An Astro 7 theme for product designers and makers, with case studies, a gallery per project and a journal, on navy lit in green, blue and violet, in four languages, and built for Claude Code. €79, paid once, through Polar, with access to the theme's private repository on GitHub.
 
 [Demo](https://astro-spectra.hansmartens.workers.dev) · [Get the theme](https://buy.polar.sh/polar_cl_bhxhWLLSJ6lyhnK0iQSaemZed9Rw0MkzN5C1631juAn) · [View the theme](https://hansmartens.dev/themes/astro-spectra/)
-
-#### <img src="./icons/astro-galaxy.png" width="24" height="24" alt="" align="top"> [Astro Galaxy](https://hansmartens.dev/themes/astro-galaxy/)
-
-My first premium theme: your developer website, ready to go. An Astro 7 theme with project pages, a blog, about and contact pages, dark and light mode, built for Claude Code, and 100 on Lighthouse. €59, paid once, through Polar, with access to the theme's private repository on GitHub.
-
-[Demo](https://astro-galaxy.hansmartens.workers.dev) · [Get the theme](https://buy.polar.sh/polar_cl_dJ7STBUBm8Xl3XIinZWSax3I7DPjpDghPL4Xf1VJV4I) · [View the theme](https://hansmartens.dev/themes/astro-galaxy/)
 
 #### <img src="./icons/astro-lumetric.png" width="24" height="24" alt="" align="top"> [Astro Lumetric](https://hansmartens.dev/themes/astro-lumetric/)
 
