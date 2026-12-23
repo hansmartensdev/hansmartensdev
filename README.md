@@ -20,7 +20,7 @@ My second premium theme: your portfolio, with your work in depth. An Astro 7 the
 
 #### <img src="./icons/astro-lumetric.png" width="24" height="24" alt="" align="top"> [Astro Lumetric](https://hansmartens.dev/themes/astro-lumetric/)
 
-My third premium theme: a website for a software product (SaaS) in two designs, Stage and Grid. An Astro 7 theme with a pricing page, sign-in, docs and customer stories, one lime accent, four languages, dark and light mode, and built for Claude Code. €59, paid once, through Polar, with access to the theme's private repository on GitHub.
+My third premium theme: a website for a software product (SaaS) in two designs, Stage and Grid. An Astro 7 theme with a pricing page, sign-in, docs and customer stories, violet or blue as its one accent, four languages, dark and light mode, and built for Claude Code. €59, paid once, through Polar, with access to the theme's private repository on GitHub.
 
 [Demo](https://astro-lumetric.hansmartens.workers.dev) · [Get the theme](https://buy.polar.sh/polar_cl_vcd5p3pqQQBhXnZAsDFVOUeFoKouwW45yMYee12rZfr) · [View the theme](https://hansmartens.dev/themes/astro-lumetric/)
 
@@ -32,7 +32,7 @@ A portfolio and blog theme with a 3D droplet in the hero, in English, Spanish, F
 
 #### <img src="./icons/astro-rocket.png" width="24" height="24" alt="" align="top"> [Astro Rocket](https://github.com/hansmartensdev/Astro-Rocket)
 
-A theme for a freelance web designer or developer, for Astro 7, with 70 components, two colours, four languages and light and dark mode. Listed in the [Astro themes directory](https://astro.build/themes/details/astro-rocket-theme/).
+A theme for a freelance web designer or developer, for Astro 7, with 70 components, four languages and light and dark mode. Listed in the [Astro themes directory](https://astro.build/themes/details/astro-rocket-theme/).
 
 [Demo](https://astrorocket.dev) · [Code](https://github.com/hansmartensdev/Astro-Rocket) · [View the theme](https://hansmartens.dev/themes/astro-rocket/)
 
