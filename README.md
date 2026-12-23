@@ -20,7 +20,7 @@ My second premium theme: your portfolio, with your work in depth. An Astro 7 the
 
 #### <img src="./icons/astro-lumetric.png" width="24" height="24" alt="" align="top"> [Astro Lumetric](https://hansmartens.dev/themes/astro-lumetric/)
 
-My third premium theme: a website for a software product (SaaS) in two designs, Stage and Grid. An Astro 7 theme with a pricing page, sign-in, docs and customer stories, one lime accent, four languages, dark and light mode, and built for Claude Code. €59, paid once, through Polar, with access to the theme's private repository on GitHub.
+My third premium theme: a website for a software product (SaaS) in two designs, Stage and Grid. An Astro 7 theme with a pricing page, sign-in, docs and customer stories, violet or blue as its one accent, four languages, dark and light mode, and built for Claude Code. €59, paid once, through Polar, with access to the theme's private repository on GitHub.
 
 [Demo](https://astro-lumetric.hansmartens.workers.dev) · [Get the theme](https://buy.polar.sh/polar_cl_vcd5p3pqQQBhXnZAsDFVOUeFoKouwW45yMYee12rZfr) · [View the theme](https://hansmartens.dev/themes/astro-lumetric/)
 
