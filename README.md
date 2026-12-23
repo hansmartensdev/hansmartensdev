@@ -32,7 +32,7 @@ A portfolio and blog theme with a 3D droplet in the hero, in English, Spanish, F
 
 #### <img src="./icons/astro-rocket.png" width="24" height="24" alt="" align="top"> [Astro Rocket](https://github.com/hansmartensdev/Astro-Rocket)
 
-A theme for a freelance web designer or developer, for Astro 7, with 70 components, two colours, four languages and light and dark mode. Listed in the [Astro themes directory](https://astro.build/themes/details/astro-rocket-theme/).
+A theme for a freelance web designer or developer, for Astro 7, with 70 components, four languages and light and dark mode. Listed in the [Astro themes directory](https://astro.build/themes/details/astro-rocket-theme/).
 
 [Demo](https://astrorocket.dev) · [Code](https://github.com/hansmartensdev/Astro-Rocket) · [View the theme](https://hansmartens.dev/themes/astro-rocket/)
 
