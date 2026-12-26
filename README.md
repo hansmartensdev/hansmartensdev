@@ -4,25 +4,19 @@
 
 ### Hi, I'm Hans
 
-I'm an Astro developer in Veghel, the Netherlands. I've built websites since 2010, and with [Astro](https://astro.build) since 2022. I build Astro themes for the Astro community: free, MIT-licensed ones, and Astro Spectra and Astro Lumetric, my premium themes.
+I'm an Astro developer in Veghel, the Netherlands. I've built websites since 2010, and with [Astro](https://astro.build) since 2022. I build Astro themes for the Astro community: free, MIT-licensed ones, and Astro Spectra, my premium theme.
 
 ### Christmas discount
 
-Until 2 January 2027, my premium themes are €20 off with the code `XMAS2026` at the checkout: Astro Spectra for €59 and Astro Lumetric for €39. Paid once.
+Until 2 January 2027, my premium theme is €20 off with the code `XMAS2026` at the checkout: Astro Spectra for €59. Paid once.
 
 ### My themes
 
 #### <img src="./icons/astro-spectra.png" width="24" height="24" alt="" align="top"> [Astro Spectra](https://hansmartens.dev/themes/astro-spectra/)
 
-My second premium theme: your portfolio, with your work in depth. An Astro 7 theme for product designers and makers, with case studies, a gallery per project and a journal, on navy lit in green, blue and violet, in four languages, and built for Claude Code. €79, paid once, through Polar, with access to the theme's private repository on GitHub.
+My premium theme: your portfolio, with your work in depth. An Astro 7 theme for product designers and makers, with case studies, a gallery per project and a journal, on navy lit in green, blue and violet, in four languages, and built for Claude Code. €79, paid once, through Polar, with access to the theme's private repository on GitHub.
 
 [Demo](https://astro-spectra.hansmartens.workers.dev) · [Get the theme](https://buy.polar.sh/polar_cl_bhxhWLLSJ6lyhnK0iQSaemZed9Rw0MkzN5C1631juAn) · [View the theme](https://hansmartens.dev/themes/astro-spectra/)
-
-#### <img src="./icons/astro-lumetric.png" width="24" height="24" alt="" align="top"> [Astro Lumetric](https://hansmartens.dev/themes/astro-lumetric/)
-
-My third premium theme: a website for a software product (SaaS) in two designs, Stage and Grid. An Astro 7 theme with a pricing page, sign-in, docs and customer stories, violet or blue as its one accent, four languages, dark and light mode, and built for Claude Code. €59, paid once, through Polar, with access to the theme's private repository on GitHub.
-
-[Demo](https://astro-lumetric.hansmartens.workers.dev) · [Get the theme](https://buy.polar.sh/polar_cl_vcd5p3pqQQBhXnZAsDFVOUeFoKouwW45yMYee12rZfr) · [View the theme](https://hansmartens.dev/themes/astro-lumetric/)
 
 #### <img src="./icons/astro-orbit.png" width="24" height="24" alt="" align="top"> [Astro Orbit](https://github.com/hansmartensdev/Astro-Orbit)
 
@@ -51,8 +45,6 @@ I build with Astro, TypeScript and Tailwind CSS, and with Claude Code.
 
 - [Free and premium themes: what each licence lets you do](https://hansmartens.dev/blog/theme-licences/)
 - [Introducing Astro Spectra](https://hansmartens.dev/blog/introducing-astro-spectra/)
-- [Introducing Astro Lumetric](https://hansmartens.dev/blog/introducing-astro-lumetric/)
-- [What is a SaaS theme?](https://hansmartens.dev/blog/what-is-a-saas-theme/)
 - [Hi, I'm Hans Martens](https://hansmartens.dev/blog/introducing-myself/)
 - [Why I Build with Astro](https://hansmartens.dev/blog/why-i-build-with-astro/)
 - [The Lighthouse Score Explained](https://hansmartens.dev/blog/lighthouse-score-explained/)
