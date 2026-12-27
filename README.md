@@ -18,6 +18,12 @@ My premium theme: your portfolio, with your work in depth. An Astro 7 theme for 
 
 [Demo](https://astro-spectra.hansmartens.workers.dev) · [Get the theme](https://buy.polar.sh/polar_cl_bhxhWLLSJ6lyhnK0iQSaemZed9Rw0MkzN5C1631juAn) · [View the theme](https://hansmartens.dev/themes/astro-spectra/)
 
+#### <img src="./icons/astro-flightdeck.png" width="24" height="24" alt="" align="top"> [Astro Flightdeck](https://github.com/hansmartens-themes/Astro-Flightdeck)
+
+Your software product's website, ready to go. A SaaS theme for Astro 7 with a live dashboard in its hero, a pricing page, docs, customer stories and a blog, sign in and sign up, in four languages and in light and dark mode, built for Claude Code.
+
+[Demo](https://astro-flightdeck.hansmartens.workers.dev) · [Code](https://github.com/hansmartens-themes/Astro-Flightdeck) · [View the theme](https://hansmartens.dev/themes/astro-flightdeck/)
+
 #### <img src="./icons/astro-orbit.png" width="24" height="24" alt="" align="top"> [Astro Orbit](https://github.com/hansmartensdev/Astro-Orbit)
 
 A portfolio and blog theme with a 3D droplet in the hero, in English, Spanish, French or Dutch. Built on Velocity.
@@ -30,7 +36,7 @@ A theme for a freelance web designer or developer, for Astro 7, with 70 componen
 
 [Demo](https://astrorocket.dev) · [Code](https://github.com/hansmartensdev/Astro-Rocket) · [View the theme](https://hansmartens.dev/themes/astro-rocket/)
 
-Astro Orbit and Astro Rocket are free and MIT-licensed.
+Astro Flightdeck, Astro Orbit and Astro Rocket are free and MIT-licensed.
 
 ### How I build
 
